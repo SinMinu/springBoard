@@ -1,5 +1,6 @@
 jwt:
-  secret: ZG9uZ2h1bi1zaGFycC1kYnJ1YS13ZWItcHJvamVjdC11c2luZy1qd3Qtc2VjcmV0LURvbmdodW4tc3ByaW5nLWJvb3Qtand0LWJhY2stZW5kLWFuZC1qcy1jb2xsYWJv
+  # 서명 키는 저장소에 두지 않고 환경변수(JWT_SECRET)로 주입합니다.
+  secret: ${JWT_SECRET:local-dev-only-change-me}
 
   access:
     expiration: 80
